@@ -1,0 +1,43 @@
+[1.154s] Invoking command in '/home/asrahina/skill_ws/src/my_py_pkg': PYTHONPATH=/home/asrahina/skill_ws/src/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_py_pkg build --build-base /home/asrahina/skill_ws/src/build/my_py_pkg/build install --record /home/asrahina/skill_ws/src/build/my_py_pkg/install.log --single-version-externally-managed install_data
+[1.529s] running egg_info
+[1.530s] creating ../build/my_py_pkg/my_py_pkg.egg-info
+[1.543s] writing ../build/my_py_pkg/my_py_pkg.egg-info/PKG-INFO
+[1.543s] writing dependency_links to ../build/my_py_pkg/my_py_pkg.egg-info/dependency_links.txt
+[1.544s] writing entry points to ../build/my_py_pkg/my_py_pkg.egg-info/entry_points.txt
+[1.544s] writing requirements to ../build/my_py_pkg/my_py_pkg.egg-info/requires.txt
+[1.545s] writing top-level names to ../build/my_py_pkg/my_py_pkg.egg-info/top_level.txt
+[1.545s] writing manifest file '../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[1.600s] listing git files failed - pretending there aren't any
+[1.648s] reading manifest file '../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[1.648s] adding license file 'LICENSE'
+[1.648s] writing manifest file '../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[1.649s] running build
+[1.649s] running build_py
+[1.650s] creating /home/asrahina/skill_ws/src/build/my_py_pkg/build
+[1.650s] creating /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib
+[1.650s] creating /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib/my_py_pkg
+[1.650s] copying my_py_pkg/pub.py -> /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib/my_py_pkg
+[1.651s] copying my_py_pkg/sub.py -> /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib/my_py_pkg
+[1.651s] copying my_py_pkg/__init__.py -> /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib/my_py_pkg
+[1.651s] running install
+[1.655s] running install_lib
+[1.669s] creating /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[1.670s] copying /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib/my_py_pkg/pub.py -> /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[1.670s] copying /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib/my_py_pkg/sub.py -> /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[1.670s] copying /home/asrahina/skill_ws/src/build/my_py_pkg/build/lib/my_py_pkg/__init__.py -> /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[1.671s] byte-compiling /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/pub.py to pub.cpython-310.pyc
+[1.672s] byte-compiling /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/sub.py to sub.cpython-310.pyc
+[1.672s] byte-compiling /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/__init__.py to __init__.cpython-310.pyc
+[1.673s] running install_data
+[1.673s] creating /home/asrahina/skill_ws/src/install/my_py_pkg/share/ament_index
+[1.674s] creating /home/asrahina/skill_ws/src/install/my_py_pkg/share/ament_index/resource_index
+[1.674s] creating /home/asrahina/skill_ws/src/install/my_py_pkg/share/ament_index/resource_index/packages
+[1.674s] copying resource/my_py_pkg -> /home/asrahina/skill_ws/src/install/my_py_pkg/share/ament_index/resource_index/packages
+[1.674s] copying package.xml -> /home/asrahina/skill_ws/src/install/my_py_pkg/share/my_py_pkg
+[1.674s] running install_egg_info
+[1.688s] Copying ../build/my_py_pkg/my_py_pkg.egg-info to /home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg-0.0.0-py3.10.egg-info
+[1.689s] running install_scripts
+[1.745s] Installing listener script to /home/asrahina/skill_ws/src/install/my_py_pkg/lib/my_py_pkg
+[1.745s] Installing talker script to /home/asrahina/skill_ws/src/install/my_py_pkg/lib/my_py_pkg
+[1.746s] writing list of installed files to '/home/asrahina/skill_ws/src/build/my_py_pkg/install.log'
+[1.830s] Invoked command in '/home/asrahina/skill_ws/src/my_py_pkg' returned '0': PYTHONPATH=/home/asrahina/skill_ws/src/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asrahina/skill_ws/src/install/my_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_py_pkg build --build-base /home/asrahina/skill_ws/src/build/my_py_pkg/build install --record /home/asrahina/skill_ws/src/build/my_py_pkg/install.log --single-version-externally-managed install_data
